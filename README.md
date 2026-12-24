@@ -1,0 +1,1 @@
+# para poder usar la pagina, solo abre una carpeta en visual studio, saca todo el contendio, abre una terminal, ejecuta: "python main.py". copia y pega el url en chrome y explora mi portafolio de python.

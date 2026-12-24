@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+    <title>Proyecto de Discord</title>
+  </head>
+  <body>
+    <main class="skill-page">
+      <h1 class="skill-page__title">Proyecto de Discord</h1>
+      <p class="skill-page__description">En este proyecto hice un bot de Discord que te responde con comandos. Combiné las habilidades de Discord con las de Python y HTML para crear una página web con una IA usando un modelo de IA local llamado Llama 3.2B.</p>
+      <section class="skill-page__gallery" aria-label="Imágenes del proyecto de Discord">
+        <img
+          class="skill-page__image"
+          src="{{ url_for('static', filename='img/project2.png') }}"
+          alt="Proyecto 2 de Discord"
+        />
+        <img
+          class="skill-page__image"
+          src="{{ url_for('static', filename='img/chanona1.png') }}"
+          alt="Página web con IA, imagen 1"
+        />
+        <img
+          class="skill-page__image"
+          src="{{ url_for('static', filename='img/chanona2.png') }}"
+          alt="Página web con IA, imagen 2"
+        />
+        <img
+          class="skill-page__image"
+          src="{{ url_for('static', filename='img/chanona3.png') }}"
+          alt="Página web con IA, imagen 3"
+        />
+      </section>
+      <a class="skill-page__back" href="{{ url_for('index') }}">Volver al portafolio</a>
+    </main>
+  </body>
+</html>

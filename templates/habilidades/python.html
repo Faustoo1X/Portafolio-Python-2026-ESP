@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+    <title>Proyecto de Python</title>
+  </head>
+  <body>
+    <main class="skill-page">
+      <h1 class="skill-page__title">Proyecto de Python</h1>
+      <p class="skill-page__description">Aprendí los básicos de Python con bucles for, los if y los else, las variables, etcétera.</p>
+      <img
+        class="skill-page__image"
+        src="{{ url_for('static', filename='img/project1.png') }}"
+        alt="Proyecto 1 de Python"
+      />
+      <a class="skill-page__back" href="{{ url_for('index') }}">Volver al portafolio</a>
+    </main>
+  </body>
+</html>

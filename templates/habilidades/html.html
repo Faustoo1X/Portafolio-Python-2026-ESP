@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+    <title>Proyecto de HTML y CSS</title>
+  </head>
+  <body>
+    <main class="skill-page">
+      <h1 class="skill-page__title">Proyecto de HTML y CSS</h1>
+      <p class="skill-page__description">Este no es un proyecto como tal, pero aprendimos cómo hacer páginas web utilizando HTML y CSS. HTML para codificar todo y CSS para darle estilo.</p>
+      <img
+        class="skill-page__image"
+        src="{{ url_for('static', filename='img/project3.png') }}"
+        alt="Proyecto 3 de HTML y CSS"
+      />
+      <a class="skill-page__back" href="{{ url_for('index') }}">Volver al portafolio</a>
+    </main>
+  </body>
+</html>
